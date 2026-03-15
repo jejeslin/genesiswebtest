@@ -1,0 +1,74 @@
+.centleft {
+ text-align: justify; /* The container*/
+  max-width: 400px; /* Adjust the maximum width as needed */
+    margin-left: auto;  /* Center the container horizontally */
+    margin-right: auto; /* Center the container horizontally */
+    padding: 0 20px;    /* Add some horizontal padding for spacing on smaller screens */
+}
+
+.ctr {
+  text-align: center; /*Move the text to center*/
+}
+
+/* HEADER */
+header {
+    background-color: #7ad8f0;
+    padding: 25px;
+}
+
+header h1 {
+    color: white;
+    -webkit-text-stroke-width: 2px; /* Outline width */
+  -webkit-text-stroke-color: black;
+}
+
+header h3 {
+    color: black;
+}
+
+/* SECTION */
+#creation {
+    background-color: #bdffc0;
+    margin: 20px;
+    padding: 25px;
+    border-radius: 8px;
+}
+
+#creation a {
+    float: inline-end;
+}
+
+#fall {
+    background-color:  #ffbdbd;
+    margin: 20px;
+    padding: 25px;
+    border-radius: 8px;
+}
+
+#fall a {
+    float: inline-end;
+}
+
+#cain-and-abel {
+    background-color:  #ffe4bd;
+    margin: 20px;
+    padding: 25px;
+    border-radius: 8px;
+}
+
+#cain-and-abel a {
+    float: inline-end;
+}
+
+#noah-and-the-flood {
+    background-color:  #bafcff;
+    margin: 20px;
+    padding: 25px;
+    border-radius: 8px;
+}
+
+
+
+section {
+  scroll-margin-top: 100px; /* Adjust based on your header height */
+}
